@@ -20,6 +20,7 @@ A curated list of tools and workflows for turning long Twitch, Kick and YouTube 
 - [Eklipse](https://eklipse.gg) — AI highlight clipping aimed at gaming streamers.
 - [StreamLadder](https://streamladder.com) — Converts Twitch clips to vertical formats with layout templates.
 - [Powder](https://powder.gg) — AI gaming highlight detection.
+- [SnipMoments](https://snipmoments.de) — Browser tool from Germany that turns Twitch and Kick VODs or uploaded videos into short clips with subtitles.
 
 ## AI clipping tools (podcasts and talking-head video)
 
